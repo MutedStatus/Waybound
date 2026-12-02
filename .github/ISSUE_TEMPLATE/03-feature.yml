@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest an improvement for players, server owners or quest creators.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to do?
+      description: Describe a specific situation in your world or quest book and how you handle it today.
+    validations:
+      required: true
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: How should it work?
+      description: Give an example of what the player, server owner or creator would see.
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: Relevant versions or integrations
+      description: Include the Minecraft version, loader or optional mod if your idea depends on one.

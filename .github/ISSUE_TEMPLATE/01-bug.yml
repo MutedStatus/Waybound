@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a crash, a quest that behaves unexpectedly or a problem with the journal.
+labels: ["bug"]
+body:
+  - type: input
+    id: waybound
+    attributes:
+      label: Waybound version
+      placeholder: "For example, 1.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Minecraft version, loader and loader version
+      placeholder: "For example, Minecraft 1.21.1, NeoForge 21.1.264"
+    validations:
+      required: true
+  - type: dropdown
+    id: session
+    attributes:
+      label: Where did it happen?
+      options:
+        - Singleplayer
+        - Dedicated server
+        - LAN world
+        - Before reaching a world
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce it?
+      description: List the steps, what you expected and what actually happened. Mention any relevant optional mods or resource packs.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or screenshots
+      description: A short relevant log excerpt or a screenshot is usually enough. Remove login codes, server addresses and private details before posting.

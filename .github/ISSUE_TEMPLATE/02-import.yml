@@ -1,0 +1,43 @@
+name: Quest import or migration
+description: Report a quest conversion, missing reward or player-progress migration problem.
+labels: ["bug"]
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Waybound version, Minecraft version and loader
+      placeholder: "For example, Waybound 1.0, Minecraft 1.20.1, Forge 47.4.20"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source quest format and original loader
+      description: Include the source mod or format, its version if known, and the loader that wrote the book.
+      placeholder: "For example, FTB Quests on Fabric 1.20.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Which step is affected?
+      options:
+        - Finding or previewing a book
+        - Accepting the draft or activating it
+        - Playing an imported quest
+        - Migrating player or team progress
+        - Another step
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the quest or objective ID and the exact report message if available. Describe the source behaviour and what you saw in Waybound.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Smallest example you can share
+      description: A single task, reward or dependency entry is enough. Remove login codes, player identifiers and addresses. Share only content you have permission to post.
