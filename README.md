@@ -2,26 +2,38 @@
 
 <p align="center">Create quests, tell branching stories and play together in Minecraft Java Edition.</p>
 
-<p align="center"><a href="https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story"><strong>CurseForge</strong></a> · <a href="https://lunapixel.gg/waybound/wiki"><strong>Wiki</strong></a> · <a href="https://github.com/MutedStatus/Waybound/issues"><strong>Issues</strong></a></p>
+<p align="center"><a href="https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story"><strong>CurseForge</strong></a> · <a href="https://lunapixel.gg/waybound/wiki"><strong>Wiki</strong></a> · <a href="https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/gallery"><strong>Gallery</strong></a> · <a href="https://github.com/MutedStatus/Waybound/issues"><strong>Issues</strong></a></p>
+
+## Play Waybound
+
+Press <kbd>J</kbd> to open your [Quest Book](https://lunapixel.gg/waybound/wiki/getting-started). Follow a branching story, build a town with friends or earn your next Guild rank between adventures.
+
+- **Choose your journal.** Switch between the quest tree, MMORPG view and Simple list. [Pin a goal](https://lunapixel.gg/waybound/wiki/journal-layouts) to your screen or combine the materials for several quests into one shopping list.
+- **Find work in a village.** Take deliveries, hunts and contracts from a [Quest Board](https://lunapixel.gg/waybound/wiki/village-requests). Track accepted jobs under **Quests → Quest Board** and deliver at any Waybound board. Complete contracts and promotion trials to rise through the Adventurers’ Guild.
+- **Trade with other players.** Open [Community → Offer](https://lunapixel.gg/waybound/wiki/community-jobs), request an item and deposit a reward. Another player can deliver while you’re offline. Collect the goods from your Inbox.
+- **Play together.** [Form a party](https://lunapixel.gg/waybound/wiki/parties-community) to share goals, or contribute to a server-wide quest. Each quest can have its own progress and reward rules.
+
+## Build a quest book
+
+[Create your first quest](https://lunapixel.gg/waybound/wiki/creator-basics) in the in-game editor. Drag an item onto the tree, add objectives and rewards, then link the next quest. Write [dialogue with branching replies](https://lunapixel.gg/waybound/wiki/dialogue) and test each path without changing live progress.
+
+- [Import FTB Quests](https://lunapixel.gg/waybound/wiki/import-ftb-quests) and review missing content before [publishing a book](https://lunapixel.gg/waybound/wiki/publishing).
+- [Customise board requests](https://lunapixel.gg/waybound/wiki/quest-board-datapacks) by location or installed mods, and check [optional integrations](https://lunapixel.gg/waybound/wiki/integrations) for modded tasks, recipes and maps.
 
 ## Download Waybound
 
-Choose your Minecraft version below. Each file supports both listed loaders. Install it on the server and every client. Fabric also needs **Fabric API**.
+Choose your Minecraft version below. Each file supports both listed loaders. Install it on the server and every client. Fabric also needs **Fabric API**.
 
 | Minecraft | Loaders | Java |
 | --- | --- | --- |
-| [1.20.1](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10273895) | Forge or Fabric | 17 |
-| [1.21.1](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10273919) | NeoForge or Fabric | 21 |
-| [26.1.2](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10273950) | NeoForge or Fabric | 25 |
+| [1.20.1](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10401009) | Forge or Fabric | 17 |
+| [1.21.1](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10401097) | NeoForge or Fabric | 21 |
+| [26.1.2](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10401153) | NeoForge or Fabric | 25 |
 
 > **[Upgrading an existing world?](https://lunapixel.gg/waybound/wiki/updating)** Some save upgrades are one way. Stop the game or server, back up your world and configuration, then test on a copy with the same Minecraft version and loader.
 
-## Where to start
+## Servers and support
 
-- **Players** · Press <kbd>J</kbd> to open your [Quest Book](https://lunapixel.gg/waybound/wiki/getting-started).
-- **Pack creators** · [Create your first quest](https://lunapixel.gg/waybound/wiki/creator-basics) or [import a quest book](https://lunapixel.gg/waybound/wiki/importing).
-- **Server owners** · [Manage permissions](https://lunapixel.gg/waybound/wiki/server-commands) and [back up a world](https://lunapixel.gg/waybound/wiki/backups-troubleshooting).
-
-[Report an issue](https://github.com/MutedStatus/Waybound/issues/new/choose) · [Request a feature](https://github.com/MutedStatus/Waybound/issues/new?template=03-feature.yml)
+[Commands and permissions](https://lunapixel.gg/waybound/wiki/server-commands) · [Backups and troubleshooting](https://lunapixel.gg/waybound/wiki/backups-troubleshooting) · [Report an issue](https://github.com/MutedStatus/Waybound/issues/new/choose) · [Request a feature](https://github.com/MutedStatus/Waybound/issues/new?template=03-feature.yml)
 
 For bugs, include your Minecraft version, loader, Waybound version and steps to reproduce the problem. For imports, add the quest ID and review message.
