@@ -1,6 +1,6 @@
 <p align="center"><img src="https://media.forgecdn.net/attachments/2310/935/text-logo-2-png.png" width="256" alt="Waybound" /></p>
 
-<p align="center">Create quests, tell branching stories and play together in Minecraft Java Edition.</p>
+<p align="center">Create quests, tell branching stories and play together.</p>
 
 <p align="center"><a href="https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story"><strong>CurseForge</strong></a> · <a href="https://lunapixel.gg/waybound/wiki"><strong>Wiki</strong></a> · <a href="https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/gallery"><strong>Gallery</strong></a> · <a href="https://github.com/MutedStatus/Waybound/issues"><strong>Issues</strong></a></p>
 
@@ -26,9 +26,12 @@ Choose your Minecraft version below. Each file supports both listed loaders. Ins
 
 | Minecraft | Loaders | Java |
 | --- | --- | --- |
-| [1.20.1](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10401009) | Forge or Fabric | 17 |
-| [1.21.1](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10401097) | NeoForge or Fabric | 21 |
-| [26.1.2](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10401153) | NeoForge or Fabric | 25 |
+| [1.20.1](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10471741) | Forge or Fabric | 17 |
+| [1.21.1](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10471806) | NeoForge or Fabric | 21 |
+| [26.1.2](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10471835) | NeoForge or Fabric | 25 |
+| [26.2](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10471860) | NeoForge or Fabric | 25 |
+| [26.3](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10471920) | NeoForge or Fabric | 25 |
+| [26.4](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10471952) | NeoForge or Fabric | 25 |
 
 > **[Upgrading an existing world?](https://lunapixel.gg/waybound/wiki/updating)** Some save upgrades are one way. Stop the game or server, back up your world and configuration, then test on a copy with the same Minecraft version and loader.
 
