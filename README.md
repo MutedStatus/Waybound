@@ -4,21 +4,29 @@
 
 <p align="center"><a href="https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story"><strong>CurseForge</strong></a> · <a href="https://lunapixel.gg/waybound/wiki"><strong>Wiki</strong></a> · <a href="https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/gallery"><strong>Gallery</strong></a> · <a href="https://github.com/MutedStatus/Waybound/issues"><strong>Issues</strong></a></p>
 
-## Play Waybound
-
-Press <kbd>J</kbd> to open your [Quest Book](https://lunapixel.gg/waybound/wiki/getting-started). Follow a branching story, build a town with friends or earn your next Guild rank between adventures.
-
-- **Choose your journal.** Switch between the quest tree, MMORPG view and Simple list. [Pin a goal](https://lunapixel.gg/waybound/wiki/journal-layouts) to your screen or combine the materials for several quests into one shopping list.
-- **Find work in a village.** Take deliveries, hunts and contracts from a [Quest Board](https://lunapixel.gg/waybound/wiki/village-requests). Track accepted jobs under **Quests → Quest Board** and deliver at any Waybound board. Complete contracts and promotion trials to rise through the Adventurers’ Guild.
-- **Trade with other players.** Open [Community → Offer](https://lunapixel.gg/waybound/wiki/community-jobs), request an item and deposit a reward. Another player can deliver while you’re offline. Collect the goods from your Inbox.
-- **Play together.** [Form a party](https://lunapixel.gg/waybound/wiki/parties-community) to share goals, or contribute to a server-wide quest. Each quest can have its own progress and reward rules.
+Waybound gives you a quest journal and an **in-game editor**. Build a story or create quests for your world, guide players through a modpack or give your whole server a goal to work towards.
 
 ## Build a quest book
 
-[Create your first quest](https://lunapixel.gg/waybound/wiki/creator-basics) in the in-game editor. Drag an item onto the tree, add objectives and rewards, then link the next quest. Write [dialogue with branching replies](https://lunapixel.gg/waybound/wiki/dialogue) and test each path without changing live progress.
+[Create your first quest](https://lunapixel.gg/waybound/wiki/creator-basics) by dragging an item onto the quest tree. Add objectives and rewards, then choose which quests it unlocks.
 
-- [Import FTB Quests](https://lunapixel.gg/waybound/wiki/import-ftb-quests) and review missing content before [publishing a book](https://lunapixel.gg/waybound/wiki/publishing).
-- [Customise board requests](https://lunapixel.gg/waybound/wiki/quest-board-datapacks) by location or installed mods, and check [optional integrations](https://lunapixel.gg/waybound/wiki/integrations) for modded tasks, recipes and maps.
+- **[Create a story](https://lunapixel.gg/waybound/wiki/create-a-story).** Give players a choice between taking a boat and following a forest path. Use [branching dialogue](https://lunapixel.gg/waybound/wiki/dialogue) to unlock a different quest for each reply. Test both paths without changing live progress.
+- **[Import FTB Quests](https://lunapixel.gg/waybound/wiki/import-ftb-quests).** Preview chapters, check for missing items and review which objectives, team progress and reward claims carry over before [publishing your book](https://lunapixel.gg/waybound/wiki/publishing).
+
+## Play Waybound
+
+Press <kbd>J</kbd> to open your [Quest Book](https://lunapixel.gg/waybound/wiki/getting-started). Pick a chapter, follow the story and pin your next goal.
+
+- **[Choose your view](https://lunapixel.gg/waybound/wiki/journal-layouts).** Explore the quest tree, read chapters and objectives side by side in MMORPG view or use the Simple list. Combine materials for several quests into one shopping list.
+- **[Connect your mods](https://lunapixel.gg/waybound/wiki/integrations).** Look up recipes in JEI, open a quest from JourneyMap or show players how a Create machine works with Ponder.
+- **Play together.** [Form a party](https://lunapixel.gg/waybound/wiki/parties-community) to share goals or contribute to a server-wide quest. Each quest can have its own progress and reward rules.
+
+## Quest Boards and community jobs
+
+- **Join the Guild.** Take requests from a [Quest Board](https://lunapixel.gg/waybound/wiki/village-requests). Track them under **Quests → Quest Board** and deliver at any board. Complete contracts and promotion trials to earn [Guild ranks](https://lunapixel.gg/waybound/wiki/guild).
+- **Hire another player.** Open [Community → Offer](https://lunapixel.gg/waybound/wiki/community-jobs), request an item and deposit a reward. Another player can deliver while you’re offline. Collect the goods from your Inbox.
+
+Pack creators can [customise board requests](https://lunapixel.gg/waybound/wiki/quest-board-datapacks) by location or installed mods.
 
 ## Download Waybound
 
