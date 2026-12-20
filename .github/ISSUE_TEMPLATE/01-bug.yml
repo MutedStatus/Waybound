@@ -6,14 +6,15 @@ body:
     id: waybound
     attributes:
       label: Waybound version
-      placeholder: "For example, 1.0"
+      placeholder: "For example, 3.2"
     validations:
       required: true
   - type: input
     id: environment
     attributes:
       label: Minecraft version, loader and loader version
-      placeholder: "For example, Minecraft 1.21.1, NeoForge 21.1.264"
+      description: Enter the Minecraft version you ran, even if the Waybound file supports more than one.
+      placeholder: "For example, Minecraft 26.3, NeoForge 26.3.0.119"
     validations:
       required: true
   - type: dropdown

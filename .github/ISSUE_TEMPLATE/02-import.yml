@@ -5,8 +5,8 @@ body:
   - type: input
     id: environment
     attributes:
-      label: Waybound version, Minecraft version and loader
-      placeholder: "For example, Waybound 1.0, Minecraft 1.20.1, Forge 47.4.20"
+      label: Waybound version, Minecraft version, loader and loader version
+      placeholder: "For example, Waybound 3.2, Minecraft 26.4, Fabric Loader 0.20.1"
     validations:
       required: true
   - type: input
