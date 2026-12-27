@@ -30,16 +30,16 @@ Pack creators can [customise board requests](https://lunapixel.gg/waybound/wiki/
 
 ## Download Waybound
 
-Choose your Minecraft version below. Each file supports both listed loaders. Install it on the server and every client. Fabric also needs **Fabric API**.
+[Download Waybound on CurseForge](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/all) and choose the file for your Minecraft version. Each file supports both loaders listed below. Install it on the server and every client. Fabric also needs **Fabric API**.
 
 | Minecraft | Loaders | Java |
 | --- | --- | --- |
-| [1.20.1](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10471741) | Forge or Fabric | 17 |
-| [1.21.1](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10471806) | NeoForge or Fabric | 21 |
-| [26.1.2](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10471835) | NeoForge or Fabric | 25 |
-| [26.2](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10471860) | NeoForge or Fabric | 25 |
-| [26.3](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10471920) | NeoForge or Fabric | 25 |
-| [26.4](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story/files/10471952) | NeoForge or Fabric | 25 |
+| 1.20.1 | Forge or Fabric | 17 |
+| 1.21.1 | NeoForge or Fabric | 21 |
+| 26.1.2 | NeoForge or Fabric | 25 |
+| 26.2 | NeoForge or Fabric | 25 |
+| 26.3 | NeoForge or Fabric | 25 |
+| 26.4 | NeoForge or Fabric | 25 |
 
 > **[Upgrading an existing world?](https://lunapixel.gg/waybound/wiki/updating)** Some save upgrades are one way. Stop the game or server, back up your world and configuration, then test on a copy with the same Minecraft version and loader.
 
